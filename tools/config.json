@@ -1,0 +1,33 @@
+{
+ "n": 4758,
+ "name": "Theatre Improvisation Guide",
+ "function": "Interactive theatre improvisation guide with educational guidance, myths and truths and FAQs",
+ "palette": "#2a9d8f",
+ "layout": "wings",
+ "port": 47580,
+ "defaults": [
+  34.0,
+  8.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  25.5,
+  3.64,
+  15.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (improv games)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 84 q18 -44 36 -22 q18 22 36 -22\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"24\" cy=\"84\" r=\"7\" fill=\"#2a9d8f\"/><circle cx=\"96\" cy=\"40\" r=\"7\" fill=\"#2a9d8f\"/></svg>"
+}
